@@ -1,7 +1,5 @@
 # Cài đặt gói ngôn ngữ (Language Pack) trên Windows 10/11 với PowerShell
 
-> Nguồn: https://blogcntt.com/cai-dat-goi-ngon-ngu-language-pack-tren-windows-10-11-voi-powershell/
-
 ## Giới thiệu
 
 Trên Windows 11 22H2 và Windows 10 21H2 trở lên, có thể dùng PowerShell để cài đặt và quản lý gói ngôn ngữ (Language Pack) thông qua module **LanguagePackManagement** đã tích hợp sẵn. Trên các phiên bản cũ hơn, chỉ có thể thêm/xóa gói ngôn ngữ qua Control Panel hoặc Settings (`ms-settings:regionlanguage`).
